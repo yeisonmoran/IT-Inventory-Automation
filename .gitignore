@@ -1,0 +1,15 @@
+# Reportes generados (contienen datos sensibles)
+Inventario_*.csv
+Reporte_*.csv
+
+# Archivos temporales de Windows
+*.tmp
+Thumbs.db
+desktop.ini
+
+# Carpeta de VS Code si editas desde ahi
+.vscode/
+
+# Credenciales o configuraciones locales
+config.local.ps1
+credenciales.ps1
